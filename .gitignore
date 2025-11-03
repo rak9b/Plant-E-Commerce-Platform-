@@ -1,3 +1,24 @@
+# Ignore common development artifacts
+
+# VSCode / editor
+.vscode/
+
+# Node
+node_modules/
+
+# Next.js build output
+apps/web/.next/
+
+# Local Python environments
+.venv/
+
+# Installer artifacts that may have been downloaded for setup
+apps/api/*.exe
+
+# Codacy instruction file (don't track local ai instructions)
+.github/instructions/codacy.instructions.md
+
+# End of file
 
 
 #Ignore vscode AI rules
